@@ -1,2 +1,3 @@
+// TO-DO: Do we need to add the Non-zero array requrement here?
 Verify that the index returned by the method max() given points to an element maximal
 in the array
